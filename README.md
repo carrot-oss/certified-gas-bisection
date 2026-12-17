@@ -5,6 +5,10 @@ Code, seeds and results for the paper
 > W. Ponsawat and K. Suksen, "Certified Termination for Grover Adaptive Search on Balanced Graph
 > Bipartitioning."
 
+Archived on Zenodo: [doi:10.5281/zenodo.25314547](https://doi.org/10.5281/zenodo.25314547)
+(release v1.0.0; [10.5281/zenodo.25314546](https://doi.org/10.5281/zenodo.25314546) always
+resolves to the latest release).
+
 `gascert/` is the shared library: the Dicke-subspace circuits, the confidence index (Eq. 14),
 Algorithm 1, the schedule (Eq. 21), Ross–Selinger resource counting and the noise model. Each
 experiment is a folder with a `run.py` driver that writes its results to `Result/`.

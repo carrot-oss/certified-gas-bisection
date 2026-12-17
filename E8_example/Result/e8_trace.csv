@@ -1,0 +1,5 @@
+query,B,j,M_true,P_hit,improving_shots,distinct_outcomes,best_outcome,B_after,outcome,gamma,log10_lambda,argmax_M,qubits,t_count,t_depth,rotations
+1,16,1,16,0.0319999999999999,34,18,13.0,13,improved,,,,13,77930,59725,810
+2,13,1,2,0.676,693,20,2.0,2,improved,,,,13,77930,59725,810
+3,2,1,0,0.0,0,20,,2,silent,0.0,0.0,15.0,13,77930,59725,810
+4,2,2,0,0.0,0,20,,2,silent,1.0,-144.96744368897075,17.0,13,151232,115384,1570

@@ -6,8 +6,7 @@ Code, seeds and results for the paper
 > Bipartitioning."
 
 Archived on Zenodo: [doi:10.5281/zenodo.25314547](https://doi.org/10.5281/zenodo.25314547)
-(release v1.0.0; [10.5281/zenodo.25314546](https://doi.org/10.5281/zenodo.25314546) always
-resolves to the latest release).
+(release v1.0.0, the code and results used in the paper).
 
 `gascert/` is the shared library: the Dicke-subspace circuits, the confidence index (Eq. 14),
 Algorithm 1, the schedule (Eq. 21), Ross–Selinger resource counting and the noise model. Each
